@@ -49,10 +49,10 @@ PY
 )
 
 # Usage: ./scripts/package.sh [universal|arm|intel] [--app-only]
-# Default: universal（只打 DMG 到 installers/）
+# Default: arm（只打 DMG 到 installers/；intel / universal 需显式指定）
 # --app-only：只发布 .app 到 installers/，不打 DMG
 APP_ONLY=0
-REQUESTED="universal"
+REQUESTED="arm"
 for arg in "$@"; do
   case "$arg" in
     --app-only) APP_ONLY=1 ;;
